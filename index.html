@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Cat Per Room · 한 방에 한 냥 — Cat Logic Puzzle</title>
+<meta name="description" content="One cat in every room, row and column. A cozy cat logic puzzle with 3,000 levels.">
+<meta property="og:title" content="One Cat Per Room · 한 방에 한 냥">
+<meta property="og:description" content="One cat in every room, row and column. A cozy cat logic puzzle.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F08A3C">
+<link rel="icon" id="fav" href="data:,">
+<style>
+:root{--o:#F08A3C;--o2:#F7B79E;--deep:#4A3B2E;--cream:#FBF5EC;--card:#fff;--ink:#4A3B2E;--sub:#9A8774;--line:#EFE3D3}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",sans-serif;background:var(--cream);color:var(--ink);text-align:center;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:9;background:rgba(240,138,60,.94)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{display:flex;align-items:center;gap:8px;color:#fff;font-weight:800;text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:8px}
+.lang{display:flex;gap:4px;background:rgba(255,255,255,.2);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;color:#fff;font:inherit;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;cursor:pointer}
+.lang button.on{background:#fff;color:var(--o)}
+.hero{background:linear-gradient(180deg,var(--o) 0%,var(--o2) 100%);color:#fff;padding:56px 0 64px}
+.hero .icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.hero h1{font-size:clamp(32px,6vw,52px);margin:18px 0 8px;letter-spacing:-.02em}
+.hero .tag{font-size:clamp(17px,2.6vw,22px);font-weight:700;margin:0}
+.btn{display:inline-block;margin-top:26px;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;background:#fff;color:var(--o);box-shadow:0 6px 18px rgba(0,0,0,.15)}
+section{padding:64px 0}
+h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px;letter-spacing:-.02em}
+.lead{color:var(--sub);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 18px}
+.card .e{font-size:34px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--sub);font-size:14.5px;line-height:1.55}
+.more{background:var(--deep);color:#fff}
+.more .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
+.more .card p{color:rgba(255,255,255,.75)}
+footer{padding:36px 0 48px;color:var(--sub);font-size:14px}
+footer a{color:var(--o)}
+@media (max-width:720px){.grid{grid-template-columns:1fr}}
+[data-ko]{display:none}
+html[lang=ko] [data-ko]{display:revert}
+html[lang=ko] [data-en]{display:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="./"><img class="ic" alt=""><span data-en>One Cat Per Room</span><span data-ko>한 방에 한 냥</span></a>
+<div class="lang"><button id="bko">한국어</button><button id="ben">EN</button></div></div></nav>
+<header class="hero"><div class="wrap">
+<img class="icon ic" alt="One Cat Per Room">
+<h1><span data-en>One Cat Per Room</span><span data-ko>한 방에 한 냥</span></h1>
+<p class="tag"><span data-en>Every room needs exactly one cat.</span><span data-ko>방마다 고양이는 딱 한 마리.</span></p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.onecat.perroom"><span data-en>Get it on Google Play</span><span data-ko>Google Play에서 받기</span></a>
+</div></header>
+<section><div class="wrap">
+<h2><span data-en>Three simple rules</span><span data-ko>규칙은 세 가지뿐</span></h2>
+<p class="lead"><span data-en>No guessing. Every board has exactly one answer.</span><span data-ko>찍을 필요가 없어요. 모든 판의 답은 하나뿐이에요.</span></p>
+<div class="grid">
+<div class="card"><div class="e">🏠</div><h3><span data-en>One cat in every room</span><span data-ko>방마다 한 마리</span></h3><p><span data-en>Each colored room gets exactly one cat.</span><span data-ko>색이 같은 방 하나에 고양이 한 마리.</span></p></div>
+<div class="card"><div class="e">➕</div><h3><span data-en>One in every row and column</span><span data-ko>줄마다 한 마리</span></h3><p><span data-en>Every row and every column holds one cat.</span><span data-ko>가로줄, 세로줄에도 한 마리씩.</span></p></div>
+<div class="card"><div class="e">🐾</div><h3><span data-en>Cats never touch</span><span data-ko>서로 붙으면 안 돼요</span></h3><p><span data-en>Not side by side, not even diagonally.</span><span data-ko>옆도, 대각선도 안 돼요.</span></p></div>
+</div></div></section>
+<section class="more"><div class="wrap">
+<h2><span data-en>Simple, satisfying, endless</span><span data-ko>쉽고, 손맛 좋고, 끝이 없는</span></h2>
+<p class="lead" style="color:rgba(255,255,255,.7)"><span data-en>3,000 levels, all solvable by pure logic.</span><span data-ko>3,000판 모두 추론만으로 풀려요.</span></p>
+<div class="grid">
+<div class="card"><div class="e">✨</div><h3><span data-en>Feels great</span><span data-ko>놓는 맛</span></h3><p><span data-en>Place a cat and watch the board fill in around it.</span><span data-ko>고양이를 놓으면 주변이 따다닥 채워져요.</span></p></div>
+<div class="card"><div class="e">💡</div><h3><span data-en>Hints that teach</span><span data-ko>이유를 알려 주는 힌트</span></h3><p><span data-en>Stuck? A hint shows the next step and why.</span><span data-ko>막히면 다음 한 걸음과 그 이유를 보여 줘요.</span></p></div>
+<div class="card"><div class="e">📅</div><h3><span data-en>A puzzle every day</span><span data-ko>매일 새 퍼즐</span></h3><p><span data-en>Daily puzzle, cat album, room decorating and a daily league.</span><span data-ko>오늘의 퍼즐, 고양이 도감, 방 꾸미기, 동네 리그.</span></p></div>
+</div></div></section>
+<footer><div class="wrap">🐱 One Cat Per Room · <span data-en>Contact</span><span data-ko>문의</span>: <a href="mailto:dhoguider@gmail.com">dhoguider@gmail.com</a><br>
+<a href="privacy-en.html" data-en>Privacy Policy</a><a href="privacy-ko.html" data-ko>개인정보처리방침</a></div></footer>
+<script>
+var ICON="data:image/jpeg;base64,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";document.getElementById("fav").href=ICON;[].forEach.call(document.querySelectorAll("img.ic"),function(i){i.src=ICON});
+function setLang(l){document.documentElement.lang=l;document.getElementById('bko').className=l==='ko'?'on':'';document.getElementById('ben').className=l==='en'?'on':'';try{localStorage.setItem('lang',l)}catch(e){}}
+var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+setLang(saved||((navigator.language||'en').toLowerCase().indexOf('ko')===0?'ko':'en'));
+document.getElementById('bko').onclick=function(){setLang('ko')};document.getElementById('ben').onclick=function(){setLang('en')};
+</script>
+</body>
+</html>
